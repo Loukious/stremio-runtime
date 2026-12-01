@@ -3,6 +3,8 @@
 A Rust reimplementation of the Stremio Service, reverse-engineered from the
 original server.js and the mobile app.
 
+Telegram: [Stremio announcements](https://t.me/LoukiousStremio)
+
 ## What this is
 
 The Stremio desktop app bundles a local HTTP server (`server.js` + `stremio-runtime`) that handles
